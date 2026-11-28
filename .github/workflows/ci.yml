@@ -9,5 +9,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '24'
+      - run: npm run coverage
+        env:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
       - run: npm install -g bats
       - run: bats -v
