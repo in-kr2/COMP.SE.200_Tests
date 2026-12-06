@@ -16,10 +16,8 @@ describe( "map", ()=> {
         expect(result1).to.eql([1,4,9,36]);
         const result2 = map([1,2,3,6], double_num);
         expect(result2).to.eql([2,4,6,12]);
-        });
     });
 
-describe( "map", ()=> {
     it("Should handle empty array", ()=>{
         const result1 = map([], square);
         expect(result1).to.eql([]);
@@ -42,11 +40,10 @@ describe( "map", ()=> {
     it("Should map array with letters", ()=>{
         const result1 = map(['a', 'b', 'c'], (x)=> x+'y');
         expect(result1).to.eql(["ay", "by", "cy"]);
-        });
     });
 
     it("Should handle null array", ()=>{
         const result1 = map(null, square);
         expect(result1).to.eql([]);
     });
-}):
+});
